@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+   <head>
+        <title>HTML Forms</title>
+        <link  rel="stylesheet" href="../css/register-style.css">
+   </head>
+   <body>
+      <fieldset>
+      <h1 class = "title">Register Page</h1>
+      <form action="#">
+
+            <input placeholder = "Enter Your First Name" type="text" name="FirstName" id="FirstName" required class = "text" ><br>
+
+            <input placeholder = "Enter Your Last Name" type="text" name="LastName" id="LastName" required class = "text" ><br><br>
+
+
+
+            <input placeholder = "Enter Your Email" type="email" name="Email" id="Email" required class = "text" ><br><br>
+
+            <input placeholder = "Enter Your Password" type="password" name="Password" id="Password" required class = "text" ><br>
+            <input placeholder = "Confirm Your Password" type="password" name="Password" id="Password" required class = "text" ><br>
+
+            
+            <br><label for = "dob"><b>Date of Birth</b></label>
+            <input type="date" name="dob" id="dob" required class="date"><br>
+
+            <div> <!--Dropdowns-->
+               <br>
+               <select name="gender" id="gender" class="list">
+               <option value ="Gender"><b>Gender</b></option>
+               <option value ="Female">Female</option>
+               <option for ="Male">Male</option>
+               </select>
+
+               <select name="hobby" id="hobby" class="list">
+               <option value ="Habits"><b>Habits</b></option>
+               <option value ="yls">You like sports</option>
+               <option for ="ylte">You like to eat</option>
+               <option for ="ylts">You like to sleep</option>
+               </select>
+            </div>
+            <br><input value = "Register"type="submit" name="Register" id="Register" required class="register"><br>
+
+            </fieldset>
+      </form>
+   </body>
+</html>

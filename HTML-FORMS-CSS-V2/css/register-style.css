@@ -1,0 +1,54 @@
+body{
+    text-align: center;
+    background-color: rgb(190, 104, 104);
+
+}
+
+fieldset{
+
+    width:400px;
+
+    height:520px;
+    padding: 1%;
+    position:relative;
+    background-color: rgb(222, 38, 38);
+    box-shadow: 4px 4px 2px rgba(white, white, white, .50);
+    color:white;
+}
+
+input{
+    text-align: center;
+    text-decoration: none;
+    padding: 14px 16px;
+    color: rgb(82, 90, 82);
+    width: 350px;
+}
+
+.register{
+    color:rgb(200, 77, 28);
+    background-color: rgb(222, 239, 239);
+    font-size: large;
+}
+
+.text{
+    background-color: rgb(163, 38, 38);
+    text-align: left;
+    color:white;
+}
+
+a{
+    color:orangered;
+}
+
+h1{
+    color:rgb(228, 204, 204);
+}
+
+.date{
+    width: 100px;
+    height: 1px;
+}
+
+.list{
+    display:inline-block;
+}

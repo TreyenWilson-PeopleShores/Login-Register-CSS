@@ -1,0 +1,39 @@
+body{
+    text-align: center;
+}
+
+fieldset{
+
+    width:200px;
+    height:350px;
+    padding: 1%;
+    position:fixed;
+    background-color: rgba(193, 188, 188);
+    box-shadow: 4px 4px 2px rgba(black, black, black, .50);
+
+}
+
+input{
+    text-align: center;
+    text-decoration: none;
+    padding: 14px 16px;
+    color: rgb(82, 90, 82);
+
+
+}
+
+.login{
+    width: 200px;
+    color:rgb(64, 102, 102);
+    background-color: aqua;
+    font-size: large;
+}
+
+.text{
+    width: 150px;
+    background-color: rgb(173, 168, 168);
+}
+
+a{
+    color:orangered;
+}
